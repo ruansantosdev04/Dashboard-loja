@@ -1,20 +1,10 @@
-<img width="3200" height="1800" alt="capa (10)" src="https://github.com/user-attachments/assets/cd03f510-b715-465c-8697-a06fa7a5662f" />
-<img width="3200" height="2000" alt="estrutura" src="https://github.com/user-attachments/assets/c419d31e-c07d-4bd0-b669-bab8582e8e96" />
-﻿<img width="2880" height="1800" alt="8-pedidos" src="https://github.com/user-attachments/assets/e1bd5174-d384-455a-85bd-f8df9d596ebd" />
-<img width="2880" height="1800" alt="3-clientes" src="https://github.com/user-attachments/assets/6127c46d-4476-4ab6-b871-e6609f46ec98" />
-<img width="2880" height="1800" alt="4-excluir-cliente" src="https://github.com/user-attachments/assets/6c5dca11-bdb8-46a0-8d80-9d96b84b163e" />
-<img width="2880" height="1800" alt="5-adicionar-cliente" src="https://github.com/user-attachments/assets/eb87ad60-36b1-4b35-91c9-ca4625695415" />
-<img width="2880" height="1800" alt="6-produtos" src="https://github.com/user-attachments/assets/394959b7-dd7e-4856-a29f-c143770fd7eb" />
-<img width="2880" height="1800" alt="10-perfil-adm" src="https://github.com/user-attachments/assets/c03db867-a7aa-45f9-9eed-d6ecdbc1ac79" />
-
-```markdown
 # Dashboard Loja 🏪
 
 Painel administrativo de uma loja, feito em **PHP** com **MySQL** e **Bootstrap 5**. O administrador entra pela tela de login e acessa, pela barra lateral, as áreas de clientes, produtos e pedidos, além de uma tela inicial com indicadores.
 
 > 🚧 Projeto em desenvolvimento: a área de clientes já está ligada ao banco de dados; produtos, pedidos, login e perfil ainda estão na parte visual.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/cd03f510-b715-465c-8697-a06fa7a5662f)
 
 ## ✨ Telas
 
@@ -31,7 +21,7 @@ Painel administrativo de uma loja, feito em **PHP** com **MySQL** e **Bootstrap 
 
 Banco `dashboard` com 6 tabelas: `usuarios`, `produtos`, `categorias`, `pedidos`, `itensdopedido` e `adm`, ligadas por chaves estrangeiras.
 
-![Estrutura](./docs/estrutura.png)
+![Estrutura](https://github.com/user-attachments/assets/c419d31e-c07d-4bd0-b669-bab8582e8e96)
 
 ## 🛠️ Tecnologias
 
@@ -57,41 +47,17 @@ A conexão usa `root` sem senha (veja `Model/Conexao.php`).
     ├── Dao/               # acesso ao banco (insert, select, update, delete)
     ├── BancoDeDados/      # script SQL
     ├── css/  img/
-```
 
----
+## 📸 Telas
 
-**Dashboard Loja — Painel administrativo em PHP e MySQL**
+<img width="400" alt="10-perfil-adm" src="https://github.com/user-attachments/assets/c03db867-a7aa-45f9-9eed-d6ecdbc1ac79" />
+<img width="400" alt="3-clientes" src="https://github.com/user-attachments/assets/6127c46d-4476-4ab6-b871-e6609f46ec98" />
+<img width="400" alt="4-excluir-cliente" src="https://github.com/user-attachments/assets/6c5dca11-bdb8-46a0-8d80-9d96b84b163e" />
+<img width="400" alt="5-adicionar-cliente" src="https://github.com/user-attachments/assets/eb87ad60-36b1-4b35-91c9-ca4625695415" />
+<img width="400" alt="6-produtos" src="https://github.com/user-attachments/assets/394959b7-dd7e-4856-a29f-c143770fd7eb" />
+<img width="400" alt="8-pedidos" src="https://github.com/user-attachments/assets/e1bd5174-d384-455a-85bd-f8df9d596ebd" />
 
-Painel de administração para uma loja, com login, tela inicial de indicadores e áreas de clientes, produtos e pedidos, navegadas por uma barra lateral fixa. O back-end é em PHP com PDO e segue uma separação em camadas: classes de modelo (`Model`), classes de acesso a dados (`Dao`) com consultas preparadas e um `process.php` que recebe os formulários e chama a operação certa. A área de clientes já lista e cadastra direto no banco, e a tela inicial mostra o total de clientes com um `COUNT(*)`. O banco MySQL tem 6 tabelas relacionadas por chaves estrangeiras (clientes, pedidos, itens do pedido, produtos, categorias e administradores). A interface usa Bootstrap 5, Bootstrap Icons e componentes PHP reaproveitados com `include`. Projeto em andamento.
-
-**Stack:** PHP · PDO · MySQL · Bootstrap 5 · HTML/CSS
-
----
-
-Projeto em andamento: um painel administrativo para loja 🏪
-
-Estou desenvolvendo o "Dashboard Loja" em PHP + MySQL. A ideia é o lojista ter num só lugar os clientes, os produtos e os pedidos, com indicadores na tela inicial.
-
-O que já está funcionando:
-✅ Cadastro e listagem de clientes direto no banco
-✅ Total de clientes calculado na tela inicial
-✅ Barra lateral, pesquisa e modais reaproveitados como componentes
-✅ Banco com 6 tabelas relacionadas (pedidos, itens, produtos, categorias…)
-
-Próximos passos: ligar produtos e pedidos ao banco e fazer o login de verdade.
-
-Está sendo ótimo para praticar PDO, organização em Model/DAO e modelagem de banco.
-
-Código no GitHub: github.com/ruansantosdev04/Dashboard-loja
-
-#PHP #MySQL #Bootstrap #DesenvolvimentoWeb #Backend
-
----
-
-Painel administrativo de loja em PHP, MySQL e Bootstrap: clientes, produtos, pedidos e indicadores (em desenvolvimento).
-
----
+## 💬 Sobre o projeto
 
 Esse é um painel administrativo para uma loja, que estou fazendo em PHP com MySQL. A ideia é que o dono da loja entre com login e senha e tenha tudo num lugar só: os clientes cadastrados, os produtos com preço e estoque, os pedidos com o status de cada um e, na tela inicial, alguns números importantes, como o faturamento e quantos pedidos faltam entregar.
 
